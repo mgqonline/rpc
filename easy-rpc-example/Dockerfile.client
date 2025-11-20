@@ -1,0 +1,4 @@
+FROM eclipse-temurin:8-jre
+WORKDIR /app
+COPY target/easy-rpc-example-jar-with-dependencies.jar /app/app.jar
+CMD ["java","-cp","/app/app.jar","com.easyrpc.example.ClientMain"]

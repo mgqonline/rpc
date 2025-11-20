@@ -1,0 +1,15 @@
+easy:
+  rpc:
+    registry-address: ""
+    load-balancer: consistentHash
+    static-endpoints: 127.0.0.1:8088,127.0.0.1:8089
+    rate-qps: 200
+    retry-count: 2
+    retry-backoff-ms: 200
+    breaker-min-calls: 10
+    breaker-fail-rate: 0.5
+    breaker-open-ms: 5000
+
+spring:
+  main:
+    web-application-type: none

@@ -1,0 +1,13 @@
+target/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+out/
+*.class
+*.log
+.DS_Store
+*.jar
+*.war
+*.zip

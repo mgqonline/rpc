@@ -1,0 +1,20 @@
+syntax = "proto3";
+package rpc;
+option java_package = "com.easyrpc.common.proto";
+option java_outer_classname = "RpcProto";
+
+message RpcRequest {
+  string service = 1;
+  string method = 2;
+  repeated string paramTypes = 3;
+  repeated string args = 4;
+  int64 timestamp = 5;
+  string traceId = 6;
+}
+
+message RpcResponse {
+  bool success = 1;
+  string data = 2;
+  string errorMessage = 3;
+  string errorType = 4;
+}
